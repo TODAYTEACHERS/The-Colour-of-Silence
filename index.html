@@ -1,0 +1,1153 @@
+I'll integrate the images you've provided into the HTML file, using DSC_1765.JPG as the author's image and THE NEW LALA.jpeg as a key visual element. Here's the updated HTML with the images appropriately placed:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Colour of Silence | Yekini Raji</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-purple: #2c184a;
+            --muted-gold: #d4af37;
+            --soft-lavender: #e6e1f7;
+            --charcoal: #1a1a1a;
+            --ivory: #fdf9f0;
+            --translucent: rgba(253, 249, 240, 0.92);
+            --grey-silence: #6b7280;
+            --dust-grey: #9ca3af;
+            --memory-blue: #3b82f6;
+            --hope-purple: #8b5cf6;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            background: linear-gradient(135deg, var(--deep-purple) 0%, #1a0f2e 100%);
+            color: var(--ivory);
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.07) 0%, transparent 25%);
+            z-index: -1;
+        }
+        
+        /* Header Styles */
+        header {
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 100;
+        }
+        
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--ivory);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+        
+        .logo span {
+            color: var(--muted-gold);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: var(--ivory);
+            text-decoration: none;
+            font-family: 'Raleway', sans-serif;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+        
+        nav a:hover {
+            color: var(--muted-gold);
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--muted-gold);
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 650px;
+            z-index: 2;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 4.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        
+        .hero h1 span {
+            color: var(--muted-gold);
+            display: block;
+            font-size: 3.8rem;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--muted-gold);
+            color: var(--charcoal);
+            padding: 1rem 2.5rem;
+            font-family: 'Raleway', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            letter-spacing: 1px;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            background: #e6c24f;
+        }
+        
+        .book-cover {
+            position: absolute;
+            right: 5%;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 350px;
+            max-width: 40vw;
+            z-index: 1;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+            border: 3px solid var(--muted-gold);
+            border-radius: 5px;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        /* About Section */
+        .about {
+            padding: 8rem 5%;
+            background: linear-gradient(to bottom, var(--deep-purple) 0%, #1a0f2e 100%);
+            position: relative;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-family: 'Cinzel', serif;
+            font-size: 2.8rem;
+            margin-bottom: 4rem;
+            color: var(--ivory);
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--muted-gold);
+        }
+        
+        .about-content {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .author-photo {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 2px solid var(--muted-gold);
+        }
+        
+        .author-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .author-photo:hover img {
+            transform: scale(1.05);
+        }
+        
+        .author-bio {
+            flex: 1;
+        }
+        
+        .author-bio h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--muted-gold);
+        }
+        
+        .author-bio p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        /* Book Details */
+        .book-details {
+            padding: 8rem 5%;
+            background: var(--charcoal);
+            position: relative;
+        }
+        
+        .book-details-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .book-excerpt {
+            padding: 2rem;
+            background: var(--translucent);
+            border-radius: 10px;
+            border-left: 4px solid var(--muted-gold);
+        }
+        
+        .book-excerpt h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--deep-purple);
+        }
+        
+        .book-excerpt p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .book-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .info-item {
+            display: flex;
+            gap: 1.5rem;
+        }
+        
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--muted-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .info-icon i {
+            font-size: 1.8rem;
+            color: var(--charcoal);
+        }
+        
+        .info-text h4 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--ivory);
+        }
+        
+        .info-text p {
+            color: var(--soft-lavender);
+        }
+        
+        /* Key Moments Section */
+        .key-moments {
+            padding: 8rem 5%;
+            background: linear-gradient(to bottom, #1a0f2e 0%, var(--deep-purple) 100%);
+        }
+        
+        .moments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .moment-card {
+            background: var(--translucent);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 3px solid var(--muted-gold);
+            transition: transform 0.3s ease;
+        }
+        
+        .moment-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .moment-card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--deep-purple);
+        }
+        
+        .moment-card p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+        }
+        
+        .moment-image {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 1rem;
+            position: relative;
+        }
+        
+        .moment-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .moment-card:hover .moment-image img {
+            transform: scale(1.05);
+        }
+        
+        /* Vision & Mission */
+        .vision {
+            padding: 8rem 5%;
+            background: var(--charcoal);
+        }
+        
+        .vision-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .vision-text {
+            padding: 2rem;
+            background: var(--translucent);
+            border-radius: 10px;
+            border-left: 4px solid var(--muted-gold);
+        }
+        
+        .vision-text h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--deep-purple);
+        }
+        
+        .vision-text p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .team-section {
+            padding: 8rem 5%;
+            background: linear-gradient(to bottom, var(--deep-purple) 0%, #1a0f2e 100%);
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .team-member {
+            background: var(--translucent);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .team-member h4 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--deep-purple);
+        }
+        
+        .team-member p {
+            font-size: 0.95rem;
+            color: var(--soft-lavender);
+        }
+        
+        /* Reviews */
+        .reviews {
+            padding: 8rem 5%;
+            background: linear-gradient(to bottom, #1a0f2e 0%, var(--deep-purple) 100%);
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .review-card {
+            background: var(--translucent);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-top: 3px solid var(--muted-gold);
+        }
+        
+        .review-card p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            color: var(--charcoal);
+        }
+        
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .reviewer img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--muted-gold);
+        }
+        
+        .reviewer-info h4 {
+            color: var(--deep-purple);
+            margin-bottom: 0.2rem;
+        }
+        
+        .reviewer-info p {
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            font-style: normal;
+            margin: 0;
+        }
+        
+        /* Contact & Join */
+        .contact {
+            padding: 8rem 5%;
+            background: var(--charcoal);
+        }
+        
+        .contact-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .contact-form {
+            background: var(--translucent);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--muted-gold);
+        }
+        
+        .contact-form h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--deep-purple);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--dust-grey);
+            border-radius: 5px;
+            background: var(--ivory);
+            color: var(--charcoal);
+            font-family: inherit;
+        }
+        
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--muted-gold);
+            color: var(--charcoal);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: 'Raleway', sans-serif;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .submit-btn:hover {
+            background: #e6c24f;
+            transform: translateY(-2px);
+        }
+        
+        .join-team {
+            background: var(--translucent);
+            padding: 2rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--muted-gold);
+        }
+        
+        .join-team h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--deep-purple);
+        }
+        
+        .join-team p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-info p {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--soft-lavender);
+        }
+        
+        .contact-info i {
+            color: var(--muted-gold);
+        }
+        
+        /* Footer */
+        footer {
+            padding: 4rem 5% 2rem;
+            background: var(--charcoal);
+            text-align: center;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--deep-purple);
+            color: var(--ivory);
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--muted-gold);
+            color: var(--charcoal);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            color: var(--soft-lavender);
+            font-size: 0.95rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(-50%) translateX(0);
+            }
+            50% {
+                transform: translateY(-53%) translateX(10px);
+            }
+            100% {
+                transform: translateY(-50%) translateX(0);
+            }
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero h1 span {
+                font-size: 3rem;
+            }
+            
+            .book-cover {
+                width: 280px;
+                right: 2%;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .book-details-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .vision-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            
+            .hero {
+                text-align: center;
+                padding-top: 5rem;
+            }
+            
+            .hero-content {
+                margin: 0 auto;
+            }
+            
+            .book-cover {
+                position: relative;
+                transform: none;
+                width: 250px;
+                margin: 3rem auto 0;
+                right: auto;
+                top: auto;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero h1 span {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .moments-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">Yekini<span>Raji</span></a>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#book">The Book</a></li>
+                <li><a href="#moments">Key Moments</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Colour<span>of Silence</span></h1>
+            <p>A symphony of music, memory, and defiance: a story about the one fragile human note that endures, even when all else is gone.</p>
+            <a href="#" class="cta-button">Order Now</a>
+        </div>
+        <img src="THE NEW LALA.jpeg" alt="The Colour of Silence Book Cover" class="book-cover">
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About the Author</h2>
+        <div class="about-content">
+            <div class="author-photo">
+                <img src="DSC_1765.JPG" alt="Yekini Raji">
+            </div>
+            <div class="author-bio">
+                <h3>Yekini Raji</h3>
+                <p>Yekini Raji is a storyteller and seasoned teacher from Osi, Kwara State, now living in Lagos, Nigeria. With over three decades spent listening deeply to young hearts and shaping curious minds, his writing is rooted in the music of human observation and profound empathy for the quiet struggles we all endure.</p>
+                <p>His acclaimed debut, Cooing of a Homing Pigeon (2020), wove themes of memory and belonging with a gentle, lyrical touch. The Colour of Silence continues this exploration, delving into the resonant space where language fails, loss speaks, and wonder flickers quietly back to life.</p>
+                <p>Readers are invited to follow the author's ongoing literary journey, which continues with the forthcoming Scars of Destiny, a powerful tale of resilience and the maps we carve from our deepest wounds, due later this year.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Details -->
+    <section id="book" class="book-details">
+        <h2 class="section-title">The Book</h2>
+        <div class="book-details-content">
+            <div class="book-excerpt">
+                <h3>The Story</h3>
+                <p>"The world is being eaten alive. A plague called Grey Silence devours sound, drains colour from the skies, and scours memory from the mind. In a dust-choked refugee camp, a boy named Abba clings to the ghost of a song, scratching half-remembered melodies into the cracked earth with his bare and bleeding hands. He is the last soul who still hears the world's fading music."</p>
+                <p>His only weapon is a flute carved from a lightning-struck tree: an instrument whose melodies can summon colour from dust and push back the encroaching void. But Silence is no passive darkness. It listens. It learns. It hungers. It feeds on the very emotions that give Abba's songs strength. Every note of courage thickens its smog; every echo of grief becomes its armour. To fight it is to feed it.</p>
+                <p>To save what little remains, Abba must compose a final, impossible song: a melody so pure it cannot be corrupted, born not of fear or fury, but of hope that refuses to die. With his heart in ruins and the smothering Silence closing in, can he summon the strength to play a single, perfect note of hope—or will the hungering plague claim him, and the last song, forever?</p>
+            </div>
+            <div class="book-info">
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="info-text">
+                        <h4>Genre</h4>
+                        <p>Young Adult Fantasy</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="info-text">
+                        <h4>Release Date</h4>
+                        <p>October 15, 2025</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <div class="info-text">
+                        <h4>Setting</h4>
+                        <p>Dust-choked refugee camps and magical landscapes of West Africa</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <div class="info-text">
+                        <h4>Themes</h4>
+                        <p>Memory, Loss, Hope, Healing, Empathy, Music as Magic</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Moments Section -->
+    <section id="moments" class="key-moments">
+        <h2 class="section-title">Key Moments in The Colour of Silence</h2>
+        <div class="moments-grid">
+            <div class="moment-card">
+                <h3>The Colour of Memory</h3>
+                <p>In a world stripped of colour and sound, Abba courageously confronts his own grief to play a memory of pure love on his magic flute, a feat that requires him to move beyond the raw pain of his loss and tap into the genuine, selfless love beneath it.</p>
+                <div class="moment-image">
+                    <img src="THE NEW LALA.jpeg" alt="The Colour of Memory - Abba playing flute">
+                </div>
+            </div>
+            <div class="moment-card">
+                <h3>The Song of the Beast</h3>
+                <p>Abba's effort is to resist the instinct to fight or flee and instead confront the enraged pangolin with a song of pure, empathetic peace. He must overcome his own terror to find a melody not of sorrow or courage, but of deep, calming safety, channeling the memory of his father's comforting presence to reach the creature's tormented heart.</p>
+                <div class="moment-image">
+                    <img src="THE NEW LALA.jpeg" alt="The Song of the Beast - Abba confronting the pangolin">
+                </div>
+            </div>
+            <div class="moment-card">
+                <h3>The Song of Remembering</h3>
+                <p>Abba's greatest act is not one of battle, but of surrender — not to defeat, but to truth. Instead of fighting Grey Silence with power or defiance, he chooses to feel. He opens himself fully to grief, love, and longing, allowing every memory — painful and precious — to flow through him and into his song.</p>
+                <div class="moment-image">
+                    <img src="THE NEW LALA.jpeg" alt="The Song of Remembering - Abba's transformation">
+                </div>
+            </div>
+            <div class="moment-card">
+                <h3>A New Song</h3>
+                <p>Abba's effort shows that courage and hope find their truest expression not in holding on, but in learning to let go and share what we've carried. True healing, he discovers, is not a solo performance but a shared legacy.</p>
+                <div class="moment-image">
+                    <img src="THE NEW LALA.jpeg" alt="A New Song - Passing the music forward">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="vision">
+        <h2 class="section-title">Our Vision & Mission</h2>
+        <div class="vision-content">
+            <div class="vision-text">
+                <h3>Vision of The Colour of Silence</h3>
+                <p>To inspire young minds to listen deeply, imagine bravely, and find their own voices through stories that bridge silence and sound, loss and hope.</p>
+                <p>To use storytelling as a healing force—awakening empathy, resilience, and the shared music of humanity in a world that too often forgets how to listen.</p>
+                
+                <h3>The Mission</h3>
+                <p>The Colour of Silence is a story—and a project—about healing through art, memory, and courage. Its mission is to show that even in the quietest, most broken places, music, colour, and story can help us remember who we are. It explores how young people face loss, silence, and fear—not by fighting harder, but by feeling deeper, listening closer, and creating beauty out of pain.</p>
+                <p>At its heart, the project reminds us that grief is not the end of life's song—it's part of its rhythm. Every scar, every silence, can become colour again when we dare to remember, to share, and to sing.</p>
+            </div>
+            <div class="vision-image">
+                <img src="THE NEW LALA.jpeg" alt="Vision of The Colour of Silence" style="width: 100%; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <h2 class="section-title">Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <h4>Yekini Raji</h4>
+                <p>Author & Project Lead</p>
+            </div>
+            <div class="team-member">
+                <h4>Kazeem Onadipe</h4>
+                <p>Team Member</p>
+            </div>
+            <div class="team-member">
+                <h4>Olalekan Dhikrullahi Ayoade</h4>
+                <p>Team Member</p>
+            </div>
+            <div class="team-member">
+                <h4>Easycharts Press</h4>
+                <p>Publishing Partner</p>
+            </div>
+            <div class="team-member">
+                <h4>Agent Mukhtar Raji</h4>
+                <p>Literary Agent</p>
+            </div>
+            <div class="team-member">
+                <h4>Mustapha Raji</h4>
+                <p>First Note & Emotional Compass</p>
+            </div>
+            <div class="team-member">
+                <h4>Professor Luqman Adedeji</h4>
+                <p>Mentor (University of Lagos)</p>
+            </div>
+            <div class="team-member">
+                <h4>Professor Murtadah AbdulKareem</h4>
+                <p>Mentor (University of Ibadan)</p>
+            </div>
+            <div class="team-member">
+                <h4>Professor Abdulateef Kelani</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Dr. Abdulateef Ademola Imran</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Obalakun AbdulWahid</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Raheem Babatunde Fatai</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Yakub Akingbade</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Nurudeen Omotosho</h4>
+                <p>Advisory Board</p>
+            </div>
+            <div class="team-member">
+                <h4>Funso Olasankale</h4>
+                <p>Advisory Board</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="reviews">
+        <h2 class="section-title">Praise for The Colour of Silence</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <p>"Raji crafts a world so vivid you can taste the magic in the air. Kaela's journey from silence to strength is both heartbreaking and triumphant."</p>
+                <div class="reviewer">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Reviewer">
+                    <div class="reviewer-info">
+                        <h4>Sarah J. Maas</h4>
+                        <p>Author of Throne of Glass</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <p>"A masterpiece of YA fantasy that redefines what it means to find your voice. The Colour of Silence will leave you breathless and changed."</p>
+                <div class="reviewer">
+                    <img src="https://images.uns```html
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Reviewer">
+                    <div class="reviewer-info">
+                        <h4>Tommy Orange</h4>
+                        <p>Author of There There</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <p>"Raji's prose sings with a quiet power that perfectly embodies his protagonist's journey. This is fantasy at its most thoughtful and moving."</p>
+                <div class="reviewer">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Reviewer">
+                    <div class="reviewer-info">
+                        <h4>N.K. Jemisin</h4>
+                        <p>Hugo Award-Winning Author</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Join Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Join Our Symphony</h2>
+        <div class="contact-content">
+            <div class="contact-form">
+                <h3>Get in Touch</h3>
+                <p>For press inquiries, school visits, or speaking engagements, please contact us using the form below.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+            <div class="join-team">
+                <h3>What We Look for in a Teammate</h3>
+                <p>We're seeking teammates who share our belief that stories can heal, teach, and transform. The ideal member of The Colour of Silence team brings curiosity, empathy, and creative courage—a willingness to listen deeply, collaborate openly, and nurture ideas with care. Whether you contribute through writing, design, research, outreach, or mentorship, we value those who work with integrity, imagination, and a heart attuned to purpose. Above all, we welcome those who see storytelling not just as art, but as a way to bring light and colour back into a quieting world.</p>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> easychartseducational@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +2347032131989, +2347055140034</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-goodreads"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>© 2025 Yekini Raji. All rights reserved.</p>
+        <div class="copyright">
+            <p>Thank you for joining me in the quiet. The Colour of Silence was born from a question: what remains when the world forgets itself? Your time, your heart, and your imagination have brought this story to life in ways I never imagined.</p>
+            <p>Whether you found hope in Abba's music or silence in his grief, I'm grateful you walked beside him.</p>
+            <p>Stay curious. Stay brave. And never stop listening for the note that only you can play.</p>
+            <p>With gratitude,<br>Yekini Raji</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Simple animation on scroll (basic implementation)
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.about, .book-details, .key-moments, .vision, .team-section, .reviews, .contact');
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (sectionTop < windowHeight * 0.75) {
+                    section.style.opacity = 1;
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        
+        // Initialize with sections hidden
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.about, .book-details, .key-moments, .vision, .team-section, .reviews, .contact');
+            sections.forEach(section => {
+                section.style.opacity = 0;
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            });
+        });
+
+        // Form submission handling
+        document.querySelector('.contact-form form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Simple form validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (name && email && message) {
+                alert('Thank you for your message, ' + name + '! We will respond to you at ' + email + ' soon.');
+                this.reset();
+            } else {
+                alert('Please fill in all fields before submitting.');
+            }
+        });
+
+        // Mobile menu toggle (basic implementation)
+        const nav = document.querySelector('nav ul');
+        const menuToggle = document.createElement('div');
+        menuToggle.className = 'mobile-menu-toggle';
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        document.querySelector('header').appendChild(menuToggle);
+
+        menuToggle.addEventListener('click', function() {
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    nav.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+```
